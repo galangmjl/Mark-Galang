@@ -5,10 +5,6 @@ const viewerImage = viewer.querySelector('img');
 const counter = document.querySelector('#counter');
 const filters = document.querySelectorAll('[data-category]');
 const pageSize = 16;
-const suggestedPhotos = ['07', '27', '36', '16', '09', '35', '13', '44'];
-const photos = new Map(catalog.photo.map(item => [item[0], item]));
-catalog.photo = [...suggestedPhotos.map(name => photos.get(name)),
-  ...catalog.photo.filter(([name]) => !suggestedPhotos.includes(name))];
 
 let category = 'photo';
 let visible = 0;
