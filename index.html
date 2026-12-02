@@ -3,91 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected videography, animation, photography and graphic design by Mark Galang.">
-  <meta name="theme-color" content="#171814">
-  <title>Mark Galang — Creative Portfolio</title>
+  <meta name="description" content="Selected videography, animation, photography and graphic design by Mark Galang">
+  <meta name="theme-color" content="#111111">
+  <title>Mark Galang — Portfolio</title>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
   <link rel="stylesheet" href="style.css">
   <script src="catalog.js" defer></script>
   <script src="gallery.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="header" id="top">
-    <div class="wrap bar">
-      <a class="wordmark" href="./">Mark<span>.</span> Galang</a>
-      <nav aria-label="Main navigation">
-        <a href="#film">Film</a>
-        <a href="#stills">Stills</a>
-        <a href="contact/">Contact</a>
-      </nav>
+  <header class="masthead shell" id="top">
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="./" aria-current="page">Portfolio</a>
+      <a href="contact/">Contact</a>
+    </nav>
+    <a class="signature" href="./"><img src="signature.png" width="530" height="146" alt="Mark Galang"></a>
+    <div class="social" aria-label="Social links">
+      <a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/galangmjl/"></a>
+      <a class="instagram" aria-label="Instagram" href="https://www.instagram.com/galangmjl/"></a>
+      <a class="youtube" aria-label="YouTube" href="https://www.youtube.com/@galangmjl"></a>
     </div>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Creative portfolio</p>
-          <h1 id="hero-title">Mark<br>Galang<span>.</span></h1>
-          <p class="hero-intro">Videography, animation, photography &amp; design.</p>
-          <a class="button" href="#film">View selected work</a>
-        </div>
-        <div class="hero-visual">
-          <img src="assets/photo/40.webp" width="1440" height="1800" fetchpriority="high" alt="Overhead composition of coffee being prepared">
-        </div>
+  <main class="shell portfolio" id="main">
+    <h1 class="visually-hidden">Mark Galang</h1>
+    <section class="work-section" id="film" aria-labelledby="film-title">
+      <h2 id="film-title">Videos</h2>
+      <div class="video-grid">
+        <iframe class="reel" title="Videography reel 1" src="https://www-ccv.adobe.io/v1/player/ccv/HRHXMKiyGIp/embed?bgcolor=%23111111&amp;lazyLoading=true&amp;api_key=BehancePro2View" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <iframe class="reel" title="Videography reel 2" src="https://www-ccv.adobe.io/v1/player/ccv/BsWmvb5rYzZ/embed?bgcolor=%23111111&amp;lazyLoading=true&amp;api_key=BehancePro2View" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
       </div>
     </section>
-    <section class="wrap section" id="film" aria-labelledby="film-title">
-      <div class="section-heading">
-        <h2 id="film-title">Film &amp; motion</h2>
-        <p>Videography and animation</p>
-      </div>
-      <div class="films">
-        <figure>
-          <video controls playsinline preload="none" poster="assets/video/videography-1.jpg" aria-label="Videography reel one" src="assets/video/videography-1.mp4"></video>
-          <figcaption>Videography reel 01</figcaption>
-        </figure>
-        <figure>
-          <video controls playsinline preload="none" poster="assets/video/videography-2.jpg" aria-label="Videography reel two" src="assets/video/videography-2.mp4"></video>
-          <figcaption>Videography reel 02</figcaption>
-        </figure>
-        <figure>
-          <video controls playsinline preload="none" poster="assets/video/animation.jpg" aria-label="Animation reel" src="assets/video/animation.mp4"></video>
-          <figcaption>Animation reel</figcaption>
-        </figure>
+
+    <section class="work-section" id="design" aria-labelledby="design-title">
+      <h2 id="design-title">Animation &amp; Graphic Design</h2>
+      <div class="motion-grid">
+        <iframe class="reel" title="Animation reel" src="https://www-ccv.adobe.io/v1/player/ccv/N2z8TP6SKuu/embed?bgcolor=%23111111&amp;lazyLoading=true&amp;api_key=BehancePro2View" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        <div class="gallery design-gallery" data-gallery="design" aria-label="Graphic design portfolio"></div>
       </div>
     </section>
-    <section class="wrap section stills" id="stills" aria-labelledby="stills-title">
-      <div class="section-heading">
-        <h2 id="stills-title">Stills &amp; design</h2>
-        <div class="filters" aria-label="Filter gallery">
-          <button type="button" data-category="photo" aria-pressed="true">Photography</button>
-          <button type="button" data-category="design" aria-pressed="false">Graphic design</button>
-        </div>
-      </div>
-      <div id="gallery" class="gallery"></div>
-      <button id="more" class="button outline" type="button" hidden>Show more</button>
-      <dialog id="viewer" aria-label="Gallery image">
-        <div class="viewer-inner">
-          <button id="close" type="button" aria-label="Close gallery">×</button>
-          <button id="previous" type="button" aria-label="Previous image">‹</button>
-          <figure><img alt=""><figcaption id="counter" aria-live="polite"></figcaption></figure>
-          <button id="next" type="button" aria-label="Next image">›</button>
-        </div>
-      </dialog>
+
+    <section class="work-section" id="stills" aria-labelledby="stills-title">
+      <h2 id="stills-title">Photos</h2>
+      <div class="gallery photo-gallery" data-gallery="photo" aria-label="Photography portfolio"></div>
     </section>
+
+    <dialog id="viewer" aria-label="Gallery image">
+      <div class="viewer-inner">
+        <button id="close" type="button" aria-label="Close gallery" autofocus>×</button>
+        <button id="previous" type="button" aria-label="Previous image">‹</button>
+        <figure><img alt=""><figcaption id="counter" aria-live="polite"></figcaption></figure>
+        <button id="next" type="button" aria-label="Next image">›</button>
+      </div>
+    </dialog>
   </main>
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <div><p class="eyebrow">Business inquiries</p><h2>Let’s work together.</h2></div>
-      <a class="button" href="contact/">Contact Mark</a>
-    </div>
-    <div class="wrap footer-links">
-      <a href="https://www.instagram.com/galangmjl/">Instagram</a>
-      <a href="https://www.linkedin.com/in/galangmjl/">LinkedIn</a>
-      <a href="https://www.youtube.com/@galangmjl">YouTube</a>
-      <a class="up" href="#top">Back to top</a>
-    </div>
+  <footer class="shell footer">
+    <a class="profile-link" href="contact/">
+      <img src="profile.webp" width="80" height="80" loading="lazy" alt="">
+      <span>Contact Mark Galang</span>
+    </a>
   </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
 </body>
 </html>
-
