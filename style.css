@@ -185,3 +185,80 @@ body:has(dialog[open]) { overflow: hidden; }
   .contact .social { justify-content: center; }
   .portrait { width: min(75vw, 22rem); }
 }
+#film .video-grid,
+#design .motion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: 0;
+  align-items: start;
+}
+
+#film .video-grid > video,
+#design .motion-grid > video {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0;
+}
+
+#design .design-gallery {
+  display: grid !important;
+  gap: 6px !important;
+  justify-content: center;
+  align-content: center;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#design .design-gallery > * {
+  position: static;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 9 / 16;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#design .design-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  #film .video-grid,
+  #design .motion-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Stills fill the whole right column */
+@media (min-width: 701px) {
+  #design .design-gallery {
+    justify-content: stretch;
+    align-content: stretch;
+  }
+
+  #design .design-gallery > * {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  #design .design-gallery img {
+    object-fit: cover;          /* slight trim, no blank bands */
+    object-position: center;
+  }
+}
