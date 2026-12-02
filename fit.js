@@ -14,7 +14,7 @@
       items.forEach(el => el.removeAttribute('style'));
       set(gallery, 'grid-template-columns', 'repeat(3, minmax(0, 1fr))');
       items.forEach(el => {
-        set(el, 'aspect-ratio', '9 / 16');
+        set(el, 'aspect-ratio', '4 / 5');
         set(el, 'height', 'auto');
       });
       return;
